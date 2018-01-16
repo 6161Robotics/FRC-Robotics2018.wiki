@@ -2,9 +2,14 @@ Welcome to the FRC-Robotics2018 wiki!
 
 References:
  
-* [Java Tutorial](https://docs.oracle.com/javase/tutorial/java/TOC.html)
-Skip these sections for now:
-** Generics
+* [Java Tutorial](https://docs.oracle.com/javase/tutorial/java/TOC.html)<br>
+  Skip these sections for now:
+   - Language Basics: If you are already familiar with them
+   - Generics
+   - Nested Classes
+   - Annotations
+   - Packages
+  
 
 
 
