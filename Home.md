@@ -16,9 +16,9 @@ Skip these sections for now:
 
 * Git
   * Always do your work in a separate branch not the master branch
-    - create your branch from the master branch
+    - create your branch from the master branch (using git checkout)
     - Prefix the branch name with your first name (e.g. craig-development)
-  * Frequently sync (pull) your master branch with the remote repository
+  * Frequently sync (aka pull) your master branch with the remote repository
     - move to the other branch after you have done this
   * [EGit tutorial](https://www.youtube.com/watch?v=C0bFLGJqnI8&list=PL-suslzEBiMo0B5RcAikOaqDLKoG9Okub) - EGit is the Git plugin installed in Eclipse
     - Skip the last video in the series "Pushing changes between repositories" - we will only use this repository for our work.
