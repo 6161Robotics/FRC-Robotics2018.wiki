@@ -10,6 +10,7 @@ Skip these sections for now:
     - Annotations
   
   * [WIPlib Java API Documentation](http://first.wpi.edu/FRC/roborio/release/docs/java/) - the Java library used to interface with the robot
+    - Do not use any of the classes or methods (functions) that are labelled as deprecated. This means that the method/function or class still exists and is supported but it is not the best choice and you should look for some newer, more robust replacement which is often noted in the documentation.
   * [FRC Java Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java) - Documentation on the FRC web site
   * [FRC Java Tutorial](https://github.com/FRCTeam3255/FRC-Java-Tutorial) - a good reference produced by [Team 3255](https://github.com/FRCTeam3255)  
 -- Start with the PDF file
