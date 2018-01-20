@@ -15,9 +15,14 @@ Skip these sections for now:
 -- Start with the PDF file
 
 * Git
-  * [Using EGit](https://www.youtube.com/watch?v=C0bFLGJqnI8&list=PL-suslzEBiMo0B5RcAikOaqDLKoG9Okub) - the Git plugin installed in Eclipse
+  * Always do your work in a separate branch not the master branch
+    - create your branch from the master branch
+    - Prefix the branch name with your first name (e.g. craig-development)
+  * Frequently sync (pull) your master branch with the remote repository
+    - move to the other branch after you have done this
+  * [EGit tutorial](https://www.youtube.com/watch?v=C0bFLGJqnI8&list=PL-suslzEBiMo0B5RcAikOaqDLKoG9Okub) - EGit is the Git plugin installed in Eclipse
     - Skip the last video in the series "Pushing changes between repositories" - we will only use this repository for our work.
-    - As noted in a comment to the YouTube video, you will need to select 'Add to index' before you commit
+    - As noted in a comment to the YouTube video, you will need to select 'Add to index' before you commit since the EGit plugin has changed since the videos were created.
 
 * 2018 Game
   * [FRC 2018 Control System](https://wpilib.screenstepslive.com/s/currentCS)
